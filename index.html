@@ -1,142 +1,1528 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gem Atelier - Legal & Support Center</title>
-    <style>
-        :root {
-            --primary: #9B1D42;
-            --primary-dark: #6E122C;
-            --gold: #D4AF37;
-            --bg-cream: #FAF7F2;
-            --card-bg: #FFFFFF;
-            --text-dark: #2C2523;
-            --text-muted: #665C59;
-            --border-color: #E8DFD8;
-        }
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            background-color: var(--bg-cream);
-            color: var(--text-dark);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            padding: 24px;
-        }
-        .hub-card {
-            max-width: 540px;
-            width: 100%;
-            background: var(--card-bg);
-            border-radius: 20px;
-            padding: 48px 36px;
-            box-shadow: 0 16px 40px rgba(110, 18, 44, 0.08);
-            border: 1px solid var(--border-color);
-            text-align: center;
-        }
-        .brand-crest {
-            font-size: 36px;
-            color: var(--gold);
-            margin-bottom: 12px;
-        }
-        .app-title {
-            font-size: 32px;
-            font-weight: 700;
-            letter-spacing: 2px;
-            color: var(--primary);
-            text-transform: uppercase;
-            margin-bottom: 6px;
-        }
-        .app-subtitle {
-            font-size: 13px;
-            letter-spacing: 3px;
-            color: var(--gold);
-            text-transform: uppercase;
-            font-weight: 600;
-            margin-bottom: 32px;
-        }
-        .desc {
-            font-size: 15px;
-            color: var(--text-muted);
-            line-height: 1.6;
-            margin-bottom: 32px;
-        }
-        .links-group {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-        .btn-link {
-            display: block;
-            padding: 16px 24px;
-            background: #FFF9FA;
-            border: 1.5px solid #F2D2DC;
-            border-radius: 12px;
-            color: var(--primary-dark);
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 16px;
-            transition: all 0.25s ease;
-        }
-        .btn-link:hover {
-            background: var(--primary);
-            color: #FFFFFF;
-            border-color: var(--primary);
-            transform: translateY(-2px);
-            box-shadow: 0 6px 16px rgba(155, 29, 66, 0.2);
-        }
-        .btn-link span {
-            font-size: 13px;
-            font-weight: 400;
-            display: block;
-            color: inherit;
-            opacity: 0.8;
-            margin-top: 4px;
-        }
-        .footer {
-            margin-top: 36px;
-            padding-top: 20px;
-            border-top: 1px solid var(--border-color);
-            font-size: 13px;
-            color: var(--text-muted);
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Gem Atelier: Jewel Sort Puzzle — Official Site | Shadow Cat Studio</title>
+  <meta name="description" content="Step into a sunlit Parisian jewelry atelier. Sort 29 sparkling gemstone colors across 8 cuts, unlock royal puzzle twists, and craft bespoke jewelry — 1,000+ levels, no timers, 100% offline on Google Play." />
+  <meta name="theme-color" content="#8C163A" />
+
+  <!-- Open Graph / Pinterest Rich Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Gem Atelier by Shadow Cat Studio" />
+  <meta property="og:title" content="Gem Atelier: Jewel Sort Puzzle — Cozy Royal Gem Sorting on Android" />
+  <meta property="og:description" content="Sort shimmering gemstones by color and cut, craft bespoke rings, earrings, necklaces & bracelets, and unwind in Day & Night salons. Free & offline on Google Play." />
+  <meta property="og:url" content="https://ainextday-ctrl.github.io/" />
+  <meta property="og:image" content="https://ainextday-ctrl.github.io/assets/hero-salon.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Pinterest Website Claim (uncomment & paste your code when claiming ainextday-ctrl.github.io on Pinterest) -->
+  <!-- <meta name="p:domain_verify" content="YOUR_PINTEREST_VERIFICATION_CODE" /> -->
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-cream: #FAF5EE;
+      --bg-blush: #F4E9E3;
+      --surface: #FFFFFF;
+      --surface-tint: #FFF9F8;
+      --primary: #8C163A;
+      --primary-hover: #6E0F2C;
+      --primary-soft: rgba(140, 22, 58, 0.08);
+      --gold: #C29132;
+      --gold-light: #E8C77B;
+      --night-deep: #181129;
+      --night-mid: #271B42;
+      --ink: #281D20;
+      --ink-muted: #65555A;
+      --border: #E8DBD2;
+      --shadow-sm: 0 6px 20px rgba(72, 18, 36, 0.06);
+      --shadow-md: 0 18px 46px rgba(72, 18, 36, 0.11);
+      --shadow-lg: 0 26px 64px rgba(32, 12, 26, 0.22);
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 28px;
+      --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(circle at 12% 4%, rgba(232, 199, 123, 0.22), transparent 36%),
+        radial-gradient(circle at 88% 10%, rgba(140, 22, 58, 0.07), transparent 34%);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ================= Header ================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 245, 238, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(232, 219, 210, 0.85);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 68px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      box-shadow: 0 4px 12px rgba(140, 22, 58, 0.18);
+      border: 1.5px solid rgba(232, 199, 123, 0.65);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--primary);
+      letter-spacing: 0.4px;
+      white-space: nowrap;
+    }
+
+    .brand-studio {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 2px;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      min-height: 42px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      box-shadow: 0 6px 16px rgba(140, 22, 58, 0.22);
+      transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .header-cta:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(140, 22, 58, 0.3);
+    }
+
+    /* ================= Hero ================= */
+    .hero {
+      padding: 52px 0 64px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.02fr 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(194, 145, 50, 0.13);
+      border: 1px solid rgba(194, 145, 50, 0.35);
+      color: #8C6418;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(40px, 5.2vw, 62px);
+      font-weight: 700;
+      line-height: 1.04;
+      color: var(--primary);
+      letter-spacing: -0.3px;
+      margin-bottom: 10px;
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: clamp(22px, 2.6vw, 29px);
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.25;
+      margin-bottom: 18px;
+    }
+
+    .hero-desc {
+      font-size: 16px;
+      color: var(--ink-muted);
+      max-width: 520px;
+      margin-bottom: 28px;
+      line-height: 1.72;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .play-badge-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 13px;
+      padding: 11px 24px 11px 19px;
+      min-height: 58px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, #21161C 0%, #371829 100%);
+      color: #FFFFFF;
+      border: 1.5px solid rgba(232, 199, 123, 0.55);
+      box-shadow: 0 12px 28px rgba(55, 24, 41, 0.26);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .play-badge-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold-light);
+      box-shadow: 0 16px 34px rgba(140, 22, 58, 0.32);
+    }
+
+    .play-badge-text {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      line-height: 1.1;
+    }
+
+    .play-badge-sub {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 3px;
+    }
+
+    .play-badge-main {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      color: #FFFFFF;
+    }
+
+    .secondary-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 22px;
+      min-height: 58px;
+      border-radius: 15px;
+      background: var(--surface);
+      color: var(--primary);
+      border: 1.5px solid #E5CFD5;
+      font-size: 15px;
+      font-weight: 700;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.22s ease;
+    }
+
+    .secondary-btn:hover {
+      border-color: var(--primary);
+      background: var(--surface-tint);
+      transform: translateY(-2px);
+    }
+
+    .trust-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .trust-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-frame {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: var(--night-deep);
+      border: 2px solid rgba(232, 199, 123, 0.65);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-frame img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+
+    .hero-ribbon {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 20px;
+      background: linear-gradient(90deg, #FFF7F4 0%, #F7ECE6 40%, #24193B 60%, #1B132B 100%);
+      border-top: 1px solid rgba(232, 199, 123, 0.45);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .ribbon-day {
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ribbon-night {
+      color: #F6E6BC;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ================= Trailer (Night Salon Section) ================= */
+    .trailer-section {
+      position: relative;
+      padding: 76px 0;
+      background:
+        radial-gradient(circle at 20% 15%, rgba(232, 199, 123, 0.14), transparent 38%),
+        radial-gradient(circle at 82% 85%, rgba(186, 48, 96, 0.18), transparent 40%),
+        linear-gradient(160deg, var(--night-deep) 0%, var(--night-mid) 100%);
+      color: #FFFFFF;
+      border-top: 2px solid rgba(232, 199, 123, 0.35);
+      border-bottom: 2px solid rgba(232, 199, 123, 0.35);
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 38px;
+    }
+
+    h1, h2, h3 {
+      text-wrap: balance;
+    }
+
+    .section-eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .trailer-section .section-eyebrow {
+      color: var(--gold-light);
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 4vw, 44px);
+      font-weight: 700;
+      line-height: 1.12;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .trailer-section .section-title {
+      color: #FFF8EE;
+    }
+
+    .section-desc {
+      font-size: 15.5px;
+      color: var(--ink-muted);
+    }
+
+    .trailer-section .section-desc {
+      color: rgba(246, 236, 255, 0.78);
+    }
+
+    .video-shell {
+      position: relative;
+      max-width: 860px;
+      margin: 0 auto;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      background: #100B1B;
+      border: 2px solid rgba(232, 199, 123, 0.55);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+
+    .video-facade {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      padding: 0;
+      background: #100B1B;
+      cursor: pointer;
+      display: block;
+    }
+
+    .video-facade img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease, filter 0.35s ease;
+    }
+
+    .video-facade:hover img {
+      transform: scale(1.03);
+      filter: brightness(0.92);
+    }
+
+    .video-overlay {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at center, rgba(16, 11, 27, 0.16) 0%, rgba(16, 11, 27, 0.52) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .play-circle {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #F4D891 0%, #C69334 100%);
+      color: #2A121D;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 10px rgba(232, 199, 123, 0.24), 0 14px 32px rgba(0, 0, 0, 0.4);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .video-facade:hover .play-circle {
+      transform: scale(1.08);
+      box-shadow: 0 0 0 14px rgba(232, 199, 123, 0.3), 0 18px 36px rgba(0, 0, 0, 0.5);
+    }
+
+    .play-label {
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: rgba(20, 13, 35, 0.78);
+      border: 1px solid rgba(232, 199, 123, 0.45);
+      color: #FFF7E4;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
+
+    .video-shell iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .trailer-fallback {
+      text-align: center;
+      margin-top: 18px;
+      font-size: 13.5px;
+      color: rgba(246, 236, 255, 0.74);
+    }
+
+    .trailer-fallback a {
+      color: var(--gold-light);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* ================= Features ================= */
+    .features-section {
+      padding: 80px 0;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(194, 145, 50, 0.55);
+      box-shadow: var(--shadow-md);
+    }
+
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #FFF3F6 0%, #FBF1DE 100%);
+      border: 1px solid rgba(194, 145, 50, 0.35);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .feature-card h3 {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+
+    .feature-card p {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      line-height: 1.65;
+    }
+
+    /* ================= Gallery ================= */
+    .gallery-section {
+      padding: 16px 0 84px;
+    }
+
+    .swipe-hint {
+      display: none;
+      text-align: center;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--gold);
+      margin-top: -20px;
+      margin-bottom: 18px;
+      letter-spacing: 0.4px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .poster-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      text-align: left;
+      padding: 0;
+      width: 100%;
+    }
+
+    .poster-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(194, 145, 50, 0.65);
+      box-shadow: var(--shadow-md);
+    }
+
+    .poster-card img {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      background: #F4E9E3;
+    }
+
+    .poster-caption {
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .poster-zoom {
+      font-size: 12px;
+      color: var(--gold);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* ================= Download CTA & Socials ================= */
+    .cta-banner-section {
+      padding: 0 0 72px;
+    }
+
+    .cta-banner {
+      background: linear-gradient(135deg, #FFFFFF 0%, #FDF2F5 55%, #FBF3E4 100%);
+      border: 1.5px solid rgba(194, 145, 50, 0.45);
+      border-radius: var(--radius-lg);
+      padding: 46px 32px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .cta-banner-icon {
+      width: 76px;
+      height: 76px;
+      border-radius: 19px;
+      margin: 0 auto 18px;
+      border: 2px solid rgba(232, 199, 123, 0.75);
+      box-shadow: 0 12px 26px rgba(140, 22, 58, 0.2);
+    }
+
+    .cta-banner h2 {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 4vw, 44px);
+      color: var(--primary);
+      line-height: 1.12;
+      margin-bottom: 10px;
+    }
+
+    .cta-banner p {
+      font-size: 15.5px;
+      color: var(--ink-muted);
+      max-width: 540px;
+      margin: 0 auto 26px;
+    }
+
+    .cta-banner-actions {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 16px;
+      min-height: 40px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      transition: all 0.2s ease;
+    }
+
+    .social-pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    /* ================= Legal & Support Portal ================= */
+    .support-section {
+      padding: 0 0 64px;
+    }
+
+    .support-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .support-head {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    .support-head h2 {
+      font-family: var(--font-display);
+      font-size: 32px;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .support-head p {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+    }
+
+    .support-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .support-link {
+      display: block;
+      padding: 20px 18px;
+      min-height: 86px;
+      border-radius: 15px;
+      background: var(--surface-tint);
+      border: 1.5px solid #F0D5DE;
+      color: var(--primary-hover);
+      transition: all 0.22s ease;
+      text-align: center;
+    }
+
+    .support-link:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(140, 22, 58, 0.2);
+    }
+
+    .support-link strong {
+      display: block;
+      font-size: 15.5px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .support-link span {
+      display: block;
+      font-size: 12.5px;
+      opacity: 0.84;
+      line-height: 1.45;
+    }
+
+    /* ================= Footer ================= */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .footer-note {
+      font-size: 12px;
+      opacity: 0.8;
+      margin-top: 6px;
+    }
+
+    /* ================= Mobile Sticky Bottom Bar ================= */
+    .mobile-sticky-cta {
+      display: none;
+    }
+
+    /* ================= Lightbox Modal ================= */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(18, 12, 26, 0.9);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: 440px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .lightbox-img {
+      max-height: 80vh;
+      width: auto;
+      max-width: 100%;
+      border-radius: 18px;
+      border: 2px solid rgba(232, 199, 123, 0.55);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+
+    .lightbox-caption {
+      color: #FFF7EE;
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(24, 17, 41, 0.85);
+      color: #FFFFFF;
+      font-size: 24px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ================= Responsive (Tablet & Mobile) ================= */
+    @media (max-width: 920px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding: 34px 0 50px;
+      }
+
+      .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+      }
+
+      .hero-content {
+        text-align: center;
+      }
+
+      .hero-desc {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .cta-row,
+      .trust-pills {
+        justify-content: center;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .support-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .container {
+        padding: 0 18px;
+      }
+
+      .header-inner {
+        height: 62px;
+      }
+
+      .brand-studio {
+        display: none;
+      }
+
+      .header-cta {
+        padding: 9px 14px;
+        font-size: 13px;
+      }
+
+      .hero-title {
+        font-size: 40px;
+      }
+
+      .hero-subtitle {
+        font-size: 21px;
+      }
+
+      .hero-desc {
+        font-size: 15px;
+      }
+
+      .cta-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .play-badge-btn,
+      .secondary-btn {
+        width: 100%;
+      }
+
+      .hero-ribbon {
+        padding: 11px 14px;
+        font-size: 12px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 6px 12px;
+      }
+
+      .trailer-section {
+        padding: 56px 0;
+      }
+
+      .play-circle {
+        width: 64px;
+        height: 64px;
+      }
+
+      .features-section {
+        padding: 58px 0;
+      }
+
+      .feature-card {
+        padding: 22px 20px;
+      }
+
+      .gallery-section {
+        padding: 8px 0 64px;
+      }
+
+      .swipe-hint {
+        display: block;
+      }
+
+      /* Mobile Horizontal Snap Carousel */
+      .gallery-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        gap: 14px;
+        padding: 4px 18px 14px;
+        margin: 0 -18px;
+        scrollbar-width: none;
+      }
+
+      .gallery-grid::-webkit-scrollbar {
+        display: none;
+      }
+
+      .poster-card {
+        flex: 0 0 74vw;
+        max-width: 290px;
+        scroll-snap-align: center;
+      }
+
+      .cta-banner {
+        padding: 34px 20px;
+      }
+
+      .cta-banner .play-badge-btn {
+        width: 100%;
+      }
+
+      .support-card {
+        padding: 26px 18px;
+      }
+
+      .site-footer {
+        padding-bottom: calc(96px + env(safe-area-inset-bottom));
+      }
+
+      .mobile-sticky-cta {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 50;
+        padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+        background: rgba(255, 251, 247, 0.96);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-top: 1px solid var(--border);
+        box-shadow: 0 -8px 26px rgba(40, 29, 32, 0.1);
+        transform: translateY(110%);
+        transition: transform 0.28s ease;
+      }
+
+      .mobile-sticky-cta.visible {
+        transform: translateY(0);
+      }
+
+      .sticky-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-width: 0;
+      }
+
+      .sticky-left img {
+        width: 42px;
+        height: 42px;
+        border-radius: 10px;
+        flex-shrink: 0;
+      }
+
+      .sticky-title {
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--ink);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .sticky-sub {
+        font-size: 12px;
+        color: var(--ink-muted);
+      }
+
+      .sticky-btn {
+        padding: 10px 18px;
+        min-height: 44px;
+        border-radius: 999px;
+        background: var(--primary);
+        color: #FFFFFF;
+        font-size: 13.5px;
+        font-weight: 700;
+        white-space: nowrap;
+        flex-shrink: 0;
+        display: inline-flex;
+        align-items: center;
+        box-shadow: 0 4px 14px rgba(140, 22, 58, 0.25);
+      }
+    }
+  </style>
 </head>
 <body>
 
-<div class="hub-card">
-    <div class="brand-crest">✦ 💎 ✦</div>
-    <div class="app-title">Gem Atelier</div>
-    <div class="app-subtitle">Fine Jewelry Sort Puzzle</div>
-    <p class="desc">
-        Official Legal, Compliance &amp; Customer Support Portal for Gem Atelier on iOS and Android.
-    </p>
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="Gem Atelier Home">
+        <img class="brand-icon" src="assets/app-icon.png" alt="Gem Atelier app icon" width="40" height="40" />
+        <div class="brand-text">
+          <span class="brand-name">Gem Atelier</span>
+          <span class="brand-studio">Shadow Cat Studio</span>
+        </div>
+      </a>
 
-    <div class="links-group">
-        <a class="btn-link" href="https://ainextday-ctrl.github.io/gematelier-privacy/privacy.html">
-            Privacy Policy
-            <span>Data protection, SDK declarations &amp; user privacy rights</span>
-        </a>
-        <a class="btn-link" href="https://ainextday-ctrl.github.io/gematelier-privacy/terms.html">
-            Terms of Service
-            <span>Game license, virtual goods &amp; in-app purchase terms</span>
-        </a>
-        <a class="btn-link" href="mailto:support@ainewsradar.xyz">
-            Contact Support
-            <span>Direct player support, bug reports &amp; billing inquiries</span>
-        </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#trailer">Trailer</a>
+        <a href="#features">Features</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#support">Legal &amp; Support</a>
+      </nav>
+
+      <a class="header-cta" href="https://play.google.com/store/apps/details?id=com.gematelier.game" target="_blank" rel="noopener noreferrer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.4 12.5-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-3.2-3.2L4.9 21.5c.4.4 1.1.4 1.9 0l9.1-5.2-3.1-3.1zm0-.4 3.1-3.1L6.8 2.9c-.8-.4-1.5-.4-1.9 0l7.9 8.3z"/>
+        </svg>
+        Google Play
+      </a>
     </div>
+  </header>
 
-    <div class="footer">
-        &copy; 2026 Gem Atelier. All rights reserved.
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">✦ Free Cozy Puzzle · Android</div>
+          <h1 class="hero-title">Gem Atelier</h1>
+          <p class="hero-subtitle">Jewel Sort Puzzle &amp; Fine Jewelry Crafting</p>
+          <p class="hero-desc">
+            Step inside a sunlit Parisian jewelry atelier and unwind at your own pace. Sort shimmering gemstones by color and cut, unlock royal mysteries, and craft bespoke rings, earrings, necklaces, and bracelets — with zero timers and full offline play.
+          </p>
+
+          <div class="cta-row">
+            <a class="play-badge-btn" href="https://play.google.com/store/apps/details?id=com.gematelier.game" target="_blank" rel="noopener noreferrer">
+              <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M3.2 2.2c-.3.3-.5.8-.5 1.5v16.6c0 .7.2 1.2.5 1.5l.1.1 9.3-9.3v-.2L3.3 2.1l-.1.1z"/>
+                <path fill="#34A853" d="M15.7 15.6 12.6 12.5v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1z"/>
+                <path fill="#FBBC04" d="M15.8 15.5 12.6 12.3 3.2 21.7c.4.4 1 .4 1.8 0l10.8-6.2z"/>
+                <path fill="#EA4335" d="M15.8 9.1 5 2.9c-.8-.4-1.4-.4-1.8 0l9.4 9.4 3.2-3.2z"/>
+              </svg>
+              <span class="play-badge-text">
+                <span class="play-badge-sub">GET IT ON</span>
+                <span class="play-badge-main">Google Play</span>
+              </span>
+            </a>
+
+            <a class="secondary-btn" href="#trailer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5.14v14l11-7-11-7z"/>
+              </svg>
+              Watch 24s Trailer
+            </a>
+          </div>
+
+          <div class="trust-pills" aria-label="Game highlights">
+            <span class="trust-pill"><span class="trust-dot"></span>1,000+ Levels</span>
+            <span class="trust-pill"><span class="trust-dot"></span>No Timers</span>
+            <span class="trust-pill"><span class="trust-dot"></span>100% Offline</span>
+            <span class="trust-pill"><span class="trust-dot"></span>72 Languages</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="assets/hero-salon.jpg" alt="Gem Atelier Day and Night Royal Jewelry Salon" width="1280" height="720" fetchpriority="high" />
+            <div class="hero-ribbon">
+              <span class="ribbon-day">☀ Sunlit Morning Atelier</span>
+              <span class="ribbon-night">✦ Candlelit Night Salon</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Official Trailer Section (Night Salon Theme) -->
+    <section class="trailer-section" id="trailer">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Official Gameplay Preview</div>
+          <h2 class="section-title">24 Seconds Inside the Royal Salon</h2>
+          <p class="section-desc">
+            Hear the soothing crystal acoustics, watch sorted vials seal into bespoke jewelry, and switch seamlessly between sunlit day and starlit night.
+          </p>
+        </div>
+
+        <div class="video-shell" id="videoShell">
+          <button type="button" class="video-facade" id="playTrailerBtn" aria-label="Play Gem Atelier official gameplay trailer">
+            <img src="assets/trailer-cover.jpg" alt="Gem Atelier official gameplay trailer cover" width="1280" height="720" loading="lazy" />
+            <span class="video-overlay">
+              <span class="play-circle" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 3px;">
+                  <path d="M8 5.14v14l11-7-11-7z"/>
+                </svg>
+              </span>
+              <span class="play-label">Play Official Trailer · 0:24</span>
+            </span>
+          </button>
+        </div>
+
+        <p class="trailer-fallback">
+          Prefer opening directly? <a href="https://www.youtube.com/watch?v=aEpXABPzSSs" target="_blank" rel="noopener noreferrer">Watch on YouTube &rarr;</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">What Awaits Inside</div>
+          <h2 class="section-title">Designed for Calm Focus &amp; Tactile Joy</h2>
+          <p class="section-desc">
+            Every board is mathematically proven solvable with pure logic — no frantic countdowns, no stress, just sparkling craft.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 3h12l4 6-10 13L2 9z"/>
+                <path d="M2 9h20"/>
+                <path d="M12 22 8 9l4-6 4 6-4 13z"/>
+              </svg>
+            </div>
+            <div>
+              <h3>29 Gem Colors &amp; 8 Cuts</h3>
+              <p>Sort luminous sapphires, rubies, emeralds, and ambers across heart, pear, cushion, emerald, marquise, oval, hexagon, and round cuts with crisp ASMR crystal sounds.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="14" r="7"/>
+                <path d="M9.5 4h5L16 7l-4 2-4-2 1.5-3z"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Bespoke Royal Jewelry</h3>
+              <p>Complete color-matched sets and ornate jewel cases to transform raw gemstones into handcrafted rings, earrings, necklaces, and royal bracelets.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="11" width="14" height="10" rx="2.5"/>
+                <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+                <circle cx="12" cy="16" r="1.2" fill="currentColor"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Clever Royal Twists</h3>
+              <p>Lift velvet drapes, unlock golden heart padlocks with matching keys, shatter frosted crystal vials, uncover mystery stones, and conquer grand 3-tier marble cabinets.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+                <path d="M17 4v2M16 5h2"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Day &amp; Night Offline Play</h3>
+              <p>Switch effortlessly between rosy morning blossoms and a peaceful candlelit starlit night salon. Playable anywhere without Wi-Fi across 1,000+ levels.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshot Gallery -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Inside the Atelier</div>
+          <h2 class="section-title">Explore the Gameplay</h2>
+          <p class="section-desc">
+            Tap any poster to inspect the details up close.
+          </p>
+        </div>
+
+        <p class="swipe-hint">← Swipe to browse posters →</p>
+
+        <div class="gallery-grid" role="list">
+          <button type="button" class="poster-card" data-src="assets/poster-01.jpg" data-caption="Sort shimmering gemstones at your own pace" role="listitem">
+            <img src="assets/poster-01.jpg" alt="Royal jeweler gloved hand sorting blue sapphire into crystal vial" width="540" height="960" loading="lazy" />
+            <div class="poster-caption">
+              <span>Sort with Tactile Precision</span>
+              <span class="poster-zoom">Zoom +</span>
+            </div>
+          </button>
+
+          <button type="button" class="poster-card" data-src="assets/poster-02.jpg" data-caption="Turn sorted gemstones into bespoke fine jewelry" role="listitem">
+            <img src="assets/poster-02.jpg" alt="Faceted gemstones transforming into rings, necklaces, earrings, and bracelets" width="540" height="960" loading="lazy" />
+            <div class="poster-caption">
+              <span>Craft Bespoke Jewelry</span>
+              <span class="poster-zoom">Zoom +</span>
+            </div>
+          </button>
+
+          <button type="button" class="poster-card" data-src="assets/poster-03.jpg" data-caption="Unlock heart padlocks, melt frost, lift velvet & reveal mysteries" role="listitem">
+            <img src="assets/poster-03.jpg" alt="Heart padlock key, shattering frost, royal velvet drape, and mystery gem mechanics" width="540" height="960" loading="lazy" />
+            <div class="poster-caption">
+              <span>Clever Puzzle Twists</span>
+              <span class="poster-zoom">Zoom +</span>
+            </div>
+          </button>
+
+          <button type="button" class="poster-card" data-src="assets/poster-04.jpg" data-caption="Fill ornate gift boxes, twin wells & mixed bowls for royal orders" role="listitem">
+            <img src="assets/poster-04.jpg" alt="Ornate jewelry trays, velvet gift box, and sorting bowls" width="540" height="960" loading="lazy" />
+            <div class="poster-caption">
+              <span>Ornate Trays &amp; Orders</span>
+              <span class="poster-zoom">Zoom +</span>
+            </div>
+          </button>
+
+          <button type="button" class="poster-card" data-src="assets/poster-05.jpg" data-caption="Switch between sunlit morning blossoms and starlit night salon" role="listitem">
+            <img src="assets/poster-05.jpg" alt="Day and Night royal jewelry salon theme comparison" width="540" height="960" loading="lazy" />
+            <div class="poster-caption">
+              <span>Day &amp; Night Salons</span>
+              <span class="poster-zoom">Zoom +</span>
+            </div>
+          </button>
+
+          <button type="button" class="poster-card" data-src="assets/poster-06.jpg" data-caption="Advance to grand three-tier marble cabinets across 1,000+ levels" role="listitem">
+            <img src="assets/poster-06.jpg" alt="Grand three-tier marble cabinet advanced jewel sort puzzle" width="540" height="960" loading="lazy" />
+            <div class="poster-caption">
+              <span>3-Tier Grand Cabinets</span>
+              <span class="poster-zoom">Zoom +</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download CTA Banner -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="cta-banner">
+          <img class="cta-banner-icon" src="assets/app-icon.png" alt="Gem Atelier Icon" width="76" height="76" loading="lazy" />
+          <h2>Ready to Unwind in the Royal Atelier?</h2>
+          <p>Download Gem Atelier: Jewel Sort Puzzle free on Google Play and start crafting your first royal masterpiece — anytime, even offline.</p>
+
+          <div class="cta-banner-actions">
+            <a class="play-badge-btn" href="https://play.google.com/store/apps/details?id=com.gematelier.game" target="_blank" rel="noopener noreferrer">
+              <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M3.2 2.2c-.3.3-.5.8-.5 1.5v16.6c0 .7.2 1.2.5 1.5l.1.1 9.3-9.3v-.2L3.3 2.1l-.1.1z"/>
+                <path fill="#34A853" d="M15.7 15.6 12.6 12.5v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1z"/>
+                <path fill="#FBBC04" d="M15.8 15.5 12.6 12.3 3.2 21.7c.4.4 1 .4 1.8 0l10.8-6.2z"/>
+                <path fill="#EA4335" d="M15.8 9.1 5 2.9c-.8-.4-1.4-.4-1.8 0l9.4 9.4 3.2-3.2z"/>
+              </svg>
+              <span class="play-badge-text">
+                <span class="play-badge-sub">GET IT ON</span>
+                <span class="play-badge-main">Google Play</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="social-row" aria-label="Official channels">
+            <a class="social-pill" href="https://www.youtube.com/@ShadowCatGameStudio" target="_blank" rel="noopener noreferrer">YouTube · @ShadowCatGameStudio</a>
+            <a class="social-pill" href="https://www.tiktok.com/@ShadowCatStudio" target="_blank" rel="noopener noreferrer">TikTok · @ShadowCatStudio</a>
+            <a class="social-pill" href="https://www.pinterest.com/gemateliergame/" target="_blank" rel="noopener noreferrer">Pinterest · @gemateliergame</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legal, Compliance & Player Support Portal -->
+    <section class="support-section" id="support">
+      <div class="container">
+        <div class="support-card">
+          <div class="support-head">
+            <h2>Legal, Compliance &amp; Player Support</h2>
+            <p>Official policies, SDK disclosures, and direct player assistance for Gem Atelier.</p>
+          </div>
+
+          <div class="support-grid">
+            <a class="support-link" href="https://ainextday-ctrl.github.io/gematelier-privacy/privacy.html">
+              <strong>Privacy Policy</strong>
+              <span>Data protection, SDK declarations &amp; user privacy rights</span>
+            </a>
+            <a class="support-link" href="https://ainextday-ctrl.github.io/gematelier-privacy/terms.html">
+              <strong>Terms of Service</strong>
+              <span>Game license, virtual goods &amp; in-app purchase terms</span>
+            </a>
+            <a class="support-link" href="mailto:support@ainewsradar.xyz">
+              <strong>Contact Support</strong>
+              <span>Direct player support, bug reports &amp; billing inquiries</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Shadow Cat Studio &middot; Gem Atelier: Jewel Sort Puzzle. All rights reserved.</p>
+      <p class="footer-note">Google Play and the Google Play logo are trademarks of Google LLC.</p>
     </div>
-</div>
+  </footer>
 
+  <!-- Mobile Sticky Download Bar -->
+  <div class="mobile-sticky-cta" id="mobileStickyCta" aria-label="Quick download bar">
+    <div class="sticky-left">
+      <img src="assets/app-icon.png" alt="" width="42" height="42" />
+      <div style="min-width:0;">
+        <div class="sticky-title">Gem Atelier</div>
+        <div class="sticky-sub">Free &middot; Offline Puzzle</div>
+      </div>
+    </div>
+    <a class="sticky-btn" href="https://play.google.com/store/apps/details?id=com.gematelier.game" target="_blank" rel="noopener noreferrer">Get on Play</a>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Poster preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <div class="lightbox-inner">
+      <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Click-to-load privacy-friendly YouTube trailer facade
+      var playBtn = document.getElementById("playTrailerBtn");
+      var videoShell = document.getElementById("videoShell");
+      if (playBtn && videoShell) {
+        playBtn.addEventListener("click", function () {
+          var iframe = document.createElement("iframe");
+          iframe.src = "https://www.youtube-nocookie.com/embed/aEpXABPzSSs?autoplay=1&rel=0";
+          iframe.title = "Gem Atelier: Jewel Sort Puzzle Official Gameplay Trailer";
+          iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+          iframe.allowFullscreen = true;
+          videoShell.innerHTML = "";
+          videoShell.appendChild(iframe);
+        });
+      }
+
+      // 2. Gallery Lightbox
+      var lightbox = document.getElementById("lightbox");
+      var lightboxImg = document.getElementById("lightboxImg");
+      var lightboxCaption = document.getElementById("lightboxCaption");
+      var lightboxClose = document.getElementById("lightboxClose");
+
+      function openLightbox(src, caption) {
+        lightboxImg.src = src;
+        lightboxImg.alt = caption || "Gem Atelier gameplay poster";
+        lightboxCaption.textContent = caption || "";
+        lightbox.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+
+      var cards = document.querySelectorAll(".poster-card");
+      cards.forEach(function (card) {
+        card.addEventListener("click", function () {
+          openLightbox(card.getAttribute("data-src"), card.getAttribute("data-caption"));
+        });
+      });
+
+      if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+      if (lightbox) {
+        lightbox.addEventListener("click", function (e) {
+          if (e.target === lightbox) closeLightbox();
+        });
+      }
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && lightbox && lightbox.classList.contains("open")) {
+          closeLightbox();
+        }
+      });
+
+      // 3. Mobile sticky bar visibility after hero scrolls away
+      var stickyBar = document.getElementById("mobileStickyCta");
+      var heroEl = document.getElementById("top");
+      if (stickyBar && heroEl && "IntersectionObserver" in window) {
+        var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) {
+              stickyBar.classList.add("visible");
+            } else {
+              stickyBar.classList.remove("visible");
+            }
+          });
+        }, { threshold: 0.15 });
+        obs.observe(heroEl);
+      }
+    })();
+  </script>
 </body>
 </html>
